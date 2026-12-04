@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f9f8f4;
+  color: #17212b;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: #1f5146;
+  color: #ffffff;
+}
